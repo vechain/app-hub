@@ -1,8 +1,12 @@
 {
     "name": "Whalemingo Grove",
     "href": "https://whalemingogrove.xyz",
-    "desc": "A cozy grow-and-trade game on VeChain. Plant, water, harvest and breed with your NFT grow license.",
+    "desc": "Plant weed, grow your garden, harvest and trade. A cozy grow-and-trade game on VeChain.",
     "category": "games",
-    "tags": ["Game", "NFT", "Farming"],
+    "tags": [
+        "Game",
+        "NFT",
+        "Farming"
+    ],
     "isVeWorldSupported": true
 }
