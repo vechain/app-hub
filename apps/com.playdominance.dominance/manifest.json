@@ -1,0 +1,13 @@
+{
+    "name": "Dominance",
+    "href": "https://playdominance.com",
+    "desc": "A strategy war game on VeChain. Claim zones, build cities, research technology, and command mechs, vehicles and towers in real-time battles against other empires.",
+    "category": "games",
+    "tags": ["game", "strategy", "war", "pvp", "mechs"],
+    "contracts": [
+        "0xb8a3f6e8891b4e7b4c64c4edf2b84badcd91aa73",
+        "0xe17cbe80aced86b0e89e43106fdab97005c822f3",
+        "0xfd20208dcfbb62480e786f7eddd790cb7d9704c6"
+    ],
+    "isVeWorldSupported": true
+}
