@@ -1,12 +1,8 @@
 {
-    "name": "Whalemingo Grove",
-    "href": "https://whalemingogrove.xyz",
-    "desc": "Plant weed, grow your garden, harvest and trade. A cozy grow-and-trade game on VeChain.",
-    "category": "games",
-    "tags": [
-        "Game",
-        "NFT",
-        "Farming"
-    ],
-    "isVeWorldSupported": true
+  "name": "WhaleMingo Grove",
+  "href": "https://whalemingogrove.xyz",
+  "desc": "A garden simulation on VeChain. Grow, harvest, and trade in-game crops in the practice beta. Real payouts are not enabled.",
+  "category": "games",
+  "tags": ["Game", "Farming"],
+  "isVeWorldSupported": true
 }
