@@ -1,0 +1,14 @@
+{
+  "name": "BlackVeSwap",
+  "href": "https://swap.blackvemarket.com",
+  "desc": "DEX aggregator and token screener on VeChain: best-price swaps across all VeChain DEXs, limit orders, charts and LP migration.",
+  "category": "defi",
+  "tags": ["swap", "dex", "aggregator", "screener", "limit orders", "defi"],
+  "contracts": [
+    "0x29719d43c5fd1dd521e2d8990bfb4cf20e04686d",
+    "0xfd6caa0222ecfb174015a3ea44b6defd843f5257",
+    "0xad1b6d81076995d8d85cf6c3e377b43a197eb722",
+    "0x1744ec050c49afb1c7befa6b1a8d022374b1368a"
+  ],
+  "isVeWorldSupported": true
+}
