@@ -1,0 +1,10 @@
+{
+  "name": "Bangz Skate-2-Earn",
+  "href": "https://bangz-skate2earn.app",
+  "desc": "Human-powered urban mobility & DIY upcycling dApp on VeBetterDAO. Earn $B3TR with verified GPS & live photo proofs.",
+  "category": "sustainability",
+  "tags": ["dapp", "vebetterdao", "x2earn", "lifestyle", "transportation"],
+  "repo": "https://github.com/JohanT-BadsM/bangz-skate2earn",
+  "isVeWorldSupported": true,
+  "veBetterDaoId": "0x11bf2a0a5fac032ed0aa4e3a85b403103ce0a5a14925dec73a0c9a936aa265f4"
+}
