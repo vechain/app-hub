@@ -1,0 +1,18 @@
+{
+  "name": "VeCubs",
+  "href": "https://play.maisondunn.com/",
+  "desc": "Play as a VeCub. Catch, train and evolve creatures called Threads. Battle other players and mint eligible Threads as tradable NFT cards.",
+  "category": "games",
+  "tags": [
+    "games",
+    "collectibles",
+    "NFT",
+    "strategy",
+    "multiplayer"
+  ],
+  "contracts": [
+    "0xcad3f5784c8de547d22976c1e79ad4e750756a22",
+    "0x2b22fe278205fb1b725b97010759a7d124df1ee6"
+  ],
+  "isVeWorldSupported": true
+}
